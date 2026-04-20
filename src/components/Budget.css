@@ -1,0 +1,24 @@
+.budget-inputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.stat-grid  { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; margin-bottom: 20px; }
+.stat-card  { background: var(--bg-input); border-radius: var(--radius-md); padding: 14px; text-align: center; border: 1px solid var(--border); }
+.stat-label { font-size: 11px; color: var(--text-muted); margin-bottom: 5px; text-transform: uppercase; letter-spacing: .4px; }
+.stat-val   { font-family: var(--font-display); font-size: 18px; font-weight: 700; }
+
+.alloc-title {
+  font-size: 11px; font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  margin-bottom: 14px;
+}
+
+.budget-bar-wrap  { margin-bottom: 14px; }
+.budget-bar-label { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 6px; }
+.budget-bar       { height: 6px; border-radius: 4px; background: var(--bg-input); overflow: hidden; border: 1px solid var(--border); }
+.budget-bar-fill  { height: 100%; border-radius: 4px; transition: width .5s cubic-bezier(.4,0,.2,1); }
